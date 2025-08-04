@@ -1,0 +1,20 @@
+# Archivos generados automáticamente por Quartus II
+*.sof
+*.pof
+*.qdb
+*.smsg
+*.bak
+*.ddb
+*.rpt
+*.summary
+*.chg
+*.jam
+*.jic
+*.pmsf
+*.pin
+
+# Carpetas temporales
+db/
+incremental_db/
+output_files/
+simulation/
